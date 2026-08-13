@@ -3,6 +3,8 @@ from urllib.parse import urlparse
 
 import requests
 
+import utils.transport
+import utils.session
 WEBSITE_REPOS = [
 	"erpnext_com",
 	"frappe_io",
